@@ -1,0 +1,39 @@
+h1{
+    font-family: "Playwrite GB J", cursive;
+    font-size: 50px;
+    text-align: center;
+    
+}
+
+h2 {
+    font-family: "Playwrite GB J", cursive;
+    font-size: 30px;
+    margin-top: -350px;
+    margin-left: 450px; 
+}
+h3 {
+    font-family: "Playwrite GB J", cursive;
+    font-size: 50px;
+    text-align: center;
+}
+
+.parrafo1 {
+    font-family: "Playwrite GB J", cursive;
+    font-size: 20px;
+    width: 250px;
+    margin-left: 650px;
+}
+
+.parrafo2 {
+    font-family: "Playwrite GB J", cursive;
+    font-size: 20px;
+    width: 250px;
+    margin-left: 650px;
+}
+
+.parrafo3 {
+    font-family: "Playwrite GB J", cursive;
+    font-size: 20px;
+    width: 450px;
+    margin-left: 500px;
+}

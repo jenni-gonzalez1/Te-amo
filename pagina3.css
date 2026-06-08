@@ -1,0 +1,46 @@
+.foto1 {
+    width: 280px;
+    margin-left: 250px;
+    margin-top: -900px;
+}
+
+.foto2 {
+    width: 200px;
+    
+
+}
+
+.foto3 {
+    width: 150px;
+   
+}
+
+.foto4 {
+    width: 250px;
+}
+
+.contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: -850px;
+}
+
+.izquierda,
+.derecha{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.izquierda img,
+.derecha img{
+    width: 200px;
+    border-radius: 10px;
+}
+
+.texto{
+    width: 600px;
+    text-align: justify;
+}
